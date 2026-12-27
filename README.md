@@ -1,3 +1,21 @@
+# 生命演化长卷
+
+沿地质时间轴探索 149 个演化节点和 12 条类群线，搜索物种、比较体型，查看时期景观与生命之树。
+
+[打开在线演示](https://johnhuasheng.github.io/life-evolution-atlas/) · [手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/life-evolution-atlas/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [内容说明](https://github.com/johnhuasheng/life-evolution-atlas/blob/main/%E9%A1%B9%E7%9B%AE%E8%AF%B4%E6%98%8E.md)
+- [图鉴与脚本](https://github.com/johnhuasheng/life-evolution-atlas/tree/main/js)
+- [离线单页](https://github.com/johnhuasheng/life-evolution-atlas/blob/main/%E7%94%9F%E5%91%BD%E6%BC%94%E5%8C%96%E9%95%BF%E5%8D%B7_%E5%8D%95%E6%96%87%E4%BB%B6.html)
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
 # 生命演化长卷 · Life Evolution Atlas
 
 **一幅可以点击、搜索和探索的生命演化长卷。** 从地球形成、早期海洋和生命迹象，到森林出现、恐龙时代、哺乳动物兴起与人类文化，把约 45 亿年的地球历史放在同一张交互式时间轴上。
